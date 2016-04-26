@@ -1,4 +1,4 @@
-Welcome to the webpack wiki!
+Welcome to Marty The Party's webpack wiki!
 
 I have been earning a living with webpack.js for about three months... Webpack.js is awesome.
 

@@ -5,9 +5,9 @@ I have been earning a living with webpack.js for about three months... Webpack.j
 I have been coding for over 30 years.    
 
 I believe coders come in three flavors:
-1. Elite - Codes well, but can't explain.
-1. Expert - Explains well, but can't code.
-1. Master -Codes and Explains well.
+*  Elite - Codes well, but can't explain.
+*  Expert - Explains well, but can't code.
+*  Master -Codes and Explains well.
 
 I would like to become a Webpack Kung Foo Master.
 

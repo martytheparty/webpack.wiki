@@ -1,4 +1,4 @@
-The word module is very overloaded in JavaScript.  If you're a node developer then we are probably talking about the same module.  If you're a front end developer we probably aren't on the same page.
+The word module is very overloaded in JavaScript.  If you're a node developer then we are probably on the same page.  If you're a front end developer we probably aren't on the same page.
 
 We are on the same page if the modules you have in mind uses 
 
@@ -8,7 +8,7 @@ and if you use your module with
 
 > var myModule = require("myModule");
 
-The modules I am referring to would look something like:
+A module I am referring to would look something like:
 
     var consoleMessage = function(){
         console.log("Message In The Console");

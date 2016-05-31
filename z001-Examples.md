@@ -1,5 +1,5 @@
 # z001 The Power Of Bundling
-The purpose of the z001 set of examples is to demonstrate how useful bundling is and how easy webpack makes bundling.
+There are two purposes of the z001 set of examples.  First, to demonstrate how useful bundling is in general.  Second, to demonstrate how easy and intuitive webpack makes bundling.
 
 Bundling is very useful because organizing code into files and directories can make code easy to maintain, understand and explain.  Also code tends to grow organically (unfortunately) so the ideal way to name the directory structures files changes. In many cases developers avoid refactoring for more accurate directory and file naming to avoid creating bugs.  Usually this results in directory/file names that are confusing and misleading.  Using webpack to bundle your code can refactoring for naming changes easier.
 
